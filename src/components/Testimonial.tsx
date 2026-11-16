@@ -3,12 +3,12 @@ import StrathLogo from "../assets/StrathLogo.png"
 import Ahwan from "../assets/IMG-20260627-WA0001.jpg"
 export default function Testimonial() {
   return (
-    <section id="testimonial" className="bg-slate-950  text-center py-16 md:py-24">
+    <section id="testimonial" className="bg-slate-900  text-center py-16 md:py-24">
         <h1 className="text-cyan-400 tracking-wide font-bold text-2xl">Testimonial</h1>
   <p className="font-bold text-slate-300 tracking-wide py-5">What my clients say</p>
      
      <div className="grid grid-cols-1 text-slate-100 gap-4 place-items-center">
-       <div className="bg-slate-900 transition-all hover:scale-101 w-90 md:w-4xl mx-10 p-5 rounded-xl">
+       <div className="bg-slate-950 transition-all hover:scale-101 w-90 md:w-4xl mx-10 p-5 rounded-xl">
          <header className="flex flex-col  md:flex-row md:gap-0  ">
           <div className=" md:justify-start items-center  flex-col md:flex-row flex md:items-end">
             <div className="w-40 md:w-50"><img className="w-full" src={StrathLogo}/></div>
@@ -36,7 +36,7 @@ export default function Testimonial() {
        </div>
 
 
-        <div className="bg-slate-900 transition-all hover:scale-101 w-90 md:w-4xl mx-10 p-5 rounded-xl">
+        <div className="bg-slate-950 transition-all hover:scale-101 w-90 md:w-4xl mx-10 p-5 rounded-xl">
          <header className="flex flex-col md:flex-row">
           <div className=" md:justify-start md:ml-15 items-center gap-3 md:gap-10  flex-col md:flex-row flex md:items-end">
             <div className="w-15 md:w-20"><img className="w-full rounded-full " src={Ahwan}/></div>

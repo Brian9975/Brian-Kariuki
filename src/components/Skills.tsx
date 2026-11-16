@@ -2,7 +2,7 @@
 
 export default function Skills() {
   return (
-  <section id="skills" className="bg-slate-900 flex justify-center items-center py-16 md:py-24 text-center">
+  <section id="skills" className="bg-slate-950 flex justify-center items-center py-16 md:py-24 text-center">
     <div >
    <h1 className="text-2xl text-cyan-400  tracking-wide font-bold">Skills</h1>
    <p className="text-slate-300 mx-2  font-bold py-5 ">Here are technologies that l can proficiently work with</p>
