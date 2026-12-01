@@ -58,7 +58,7 @@ Wishing you continued success! And more workings in future.</p>
             </div>
                 <div>
 
-               <h6 className="text-sm  font-bold tracking-wide">From <span className="text-amber-400">L. Chrispinous</span></h6>
+               <h6 className="text-sm  font-bold tracking-wide">From <span className="text-amber-400">Ahwan Pharmacy</span></h6>
                 </div>
             </footer>
        </div>
